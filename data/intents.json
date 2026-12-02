@@ -1,0 +1,44 @@
+{
+  "intents": [
+    {
+      "name": "greeting",
+      "response": "Hello! How can I help you today?",
+      "examples": ["hi", "hello", "hey there", "good morning", "good evening", "hey", "hello, anyone there?", "hi, I need some help", "howdy", "greetings", "yo", "hello there"]
+    },
+    {
+      "name": "goodbye",
+      "response": "Goodbye! Have a great day.",
+      "examples": ["bye", "goodbye", "see you later", "talk to you soon", "that's all, bye", "have a nice day", "catch you later", "I'm leaving now", "see ya", "bye bye", "thanks, goodbye", "good night"]
+    },
+    {
+      "name": "thanks",
+      "response": "You're welcome! Anything else I can help with?",
+      "examples": ["thanks", "thank you", "thanks a lot", "thank you so much", "much appreciated", "that was helpful", "great, thanks", "cheers", "thanks for the help", "awesome, thank you", "you've been great", "I appreciate it"]
+    },
+    {
+      "name": "order_status",
+      "response": "You can track your order using the tracking link in your confirmation email. Orders usually arrive within 3-5 business days.",
+      "examples": ["where is my order", "track my package", "has my order shipped yet", "when will my order arrive", "I want to check my delivery status", "my parcel hasn't arrived", "what's the status of my order", "how long until my package gets here", "can you track order 12345", "my delivery is late", "where's my stuff", "order tracking please"]
+    },
+    {
+      "name": "refund",
+      "response": "You can return any item within 30 days for a full refund. Refunds are processed within 5-7 business days after we receive it.",
+      "examples": ["I want a refund", "how do I return an item", "can I get my money back", "I'd like to return my purchase", "what is your refund policy", "the product was damaged, I want a refund", "how long do refunds take", "I need to send this back", "start a return", "money back please", "refund me for the broken item", "cancel and refund my order"]
+    },
+    {
+      "name": "opening_hours",
+      "response": "We're open Monday to Saturday, 9am to 6pm. We're closed on Sundays.",
+      "examples": ["what time do you open", "when are you open", "what are your opening hours", "are you open on sunday", "what time do you close", "store hours please", "are you open today", "do you work on weekends", "what are your business hours", "when does the store close", "is the shop open on holidays", "what hours are you available"]
+    },
+    {
+      "name": "human_agent",
+      "response": "No problem. I'm connecting you to a human agent now.",
+      "examples": ["I want to talk to a person", "connect me to a human", "can I speak to an agent", "get me a real person", "I need customer support staff", "transfer me to a representative", "let me talk to someone", "I want to speak with a manager", "human please", "this bot isn't helping, I need an agent", "can someone call me", "live agent please"]
+    },
+    {
+      "name": "password_reset",
+      "response": "Click 'Forgot password' on the login page and we'll email you a reset link. Check your spam folder if it doesn't arrive.",
+      "examples": ["I forgot my password", "how do I reset my password", "I can't log in", "reset my password please", "I'm locked out of my account", "change my password", "my login isn't working", "password recovery", "I lost my password", "can't access my account", "send me a password reset link", "how to recover my account"]
+    }
+  ]
+}
